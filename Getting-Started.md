@@ -80,5 +80,5 @@ The developer assumes **no responsibility** for any investment decisions based o
 
 ---
 
-🔗 Next: [Features](./Features) – Explore what the app can do.
+🔗 Next: [Disclaimer & Limitations](./Disclaimer-&-Limitations)
 
