@@ -23,11 +23,8 @@ See [Disclaimer & Limitations](./Disclaimer-&-Limitations) for full details.
 3. [🛠 Tech Stack](./Tech-Stack)
 4. [🗂 Project Structure](./Project-Structure)
 5. [🚀 Getting Started](./Getting-Started)
-6. [📊 Output Visualizations](./Output-Visualizations)
-7. [⚠️ Disclaimer & Limitations](./Disclaimer-&-Limitations)
-8. [🔐 Privacy & Security](./Privacy-&-Security)
-9. [🤝 Contributing](./Contributing)
-10. [🙋 Author & Contact](./Author-&-Contact)
+6. [⚠️ Disclaimer & Limitations](./Disclaimer-&-Limitations)
+7. [🔐 Privacy & Security](./Privacy-&-Security)
 
 ---
 
